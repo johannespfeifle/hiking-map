@@ -12,4 +12,4 @@ the website of this repository, wherever no public map service has the same. The
 
 Because of the last one, the tiles as a whole are available under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/).
 
-A new version replaces the old one: `git commit --amend` and a forced push keep the repository small.
+A new version replaces the old one. A new start of the history (`git checkout --orphan`) and a forced push keep the repository small.
