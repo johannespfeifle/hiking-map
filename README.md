@@ -1,6 +1,6 @@
 # Map tiles for the hiking app
 
-Rocks, contour lines and trails of the Alps as vector tiles for zoom 12 and 13, under `{z}/{x}/{y}.pbf`. The hiking map of the app loads them from
+Rocks, contour lines and trails of the Alps and of all of Italy as vector tiles for zoom 12 and 13, under `{z}/{x}/{y}.pbf`. The hiking map of the app loads them from
 the website of this repository, wherever no public map service has the same. They are made with `scripts/map` of the app.
 
 | Layer | From | License |
